@@ -1,0 +1,3 @@
+{"case_id":"social-media-platforms-liable-user-generated-con","question":"Should social media platforms be liable for user-generated content?","source":"manual","note":"Generic contested policy question — good judge-calibration case"}
+{"case_id":"utility-smr-fleet-vs-gas-peakers-batteries","question":"Should a mid-size utility commit to an SMR fleet instead of gas peakers plus grid batteries for firming its renewables?","source":"manual","note":"Capital-allocation question with a non-obvious binding constraint"}
+{"case_id":"open-source-frontier-model-release-net-good","question":"Is open-sourcing frontier-scale model weights a net good for AI safety?","source":"manual","note":"Contested question where thesis and antithesis are both well-grounded"}

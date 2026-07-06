@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# Runtime stores — created locally, never committed
+memory/
+exemplars/
+reports/
+eval_set.jsonl
